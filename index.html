@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVF Treatment and Cancer Risk Research</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">IVF Cancer Risk Study</h1>
+                <ul class="nav-menu">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#methodology">Methodology</a></li>
+                    <li><a href="#findings">Findings</a></li>
+                    <li><a href="#references">References</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>IVF Treatment and Cancer Risk</h1>
+                <h2>In-depth Research Report: Comprehensive Analysis for Women and Offspring</h2>
+                <p class="hero-subtitle">試管嬰兒（IVF）治療與癌症風險深度研究報告：針對女性及子代的全面分析</p>
+                <div class="hero-buttons">
+                    <a href="#overview" class="btn btn-primary">Read Research</a>
+                    <a href="#findings" class="btn btn-secondary">View Findings</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="content-section">
+            <div class="container">
+                <h2>Research Overview</h2>
+                <div class="overview-grid">
+                    <div class="overview-item">
+                        <h3>Research Focus</h3>
+                        <p>This comprehensive evidence-based medicine (EBM) review examines the potential association between in vitro fertilization (IVF) treatments and cancer risk in both women undergoing treatment and their offspring.</p>
+                    </div>
+                    <div class="overview-item">
+                        <h3>Target Population</h3>
+                        <p>The study focuses on women who have undergone IVF treatment and their children, analyzing long-term health outcomes with particular attention to cancer incidence and risk factors.</p>
+                    </div>
+                    <div class="overview-item">
+                        <h3>Clinical Significance</h3>
+                        <p>Understanding the relationship between fertility treatments and cancer risk is crucial for informed clinical decision-making and patient counseling in reproductive medicine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="methodology" class="content-section">
+            <div class="container">
+                <h2>Research Methodology</h2>
+                <div class="methodology-content">
+                    <div class="method-item">
+                        <h3>Evidence-Based Approach</h3>
+                        <p>This study employs systematic review methodology, analyzing peer-reviewed literature from major medical databases including PubMed, Cochrane Library, and Embase.</p>
+                    </div>
+                    <div class="method-item">
+                        <h3>Study Selection Criteria</h3>
+                        <ul>
+                            <li>Cohort studies with long-term follow-up</li>
+                            <li>Case-control studies examining cancer outcomes</li>
+                            <li>Meta-analyses of IVF and cancer risk</li>
+                            <li>Studies including both maternal and offspring outcomes</li>
+                        </ul>
+                    </div>
+                    <div class="method-item">
+                        <h3>Data Analysis</h3>
+                        <p>Statistical analysis includes risk ratio calculations, confidence intervals, and heterogeneity assessment across different populations and cancer types.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="findings" class="content-section">
+            <div class="container">
+                <h2>Key Findings</h2>
+                <div class="findings-grid">
+                    <div class="finding-card">
+                        <h3>Maternal Cancer Risk</h3>
+                        <p>Current evidence suggests minimal increased risk of most cancer types in women following IVF treatment, with ongoing research investigating specific cancer subtypes.</p>
+                    </div>
+                    <div class="finding-card">
+                        <h3>Offspring Outcomes</h3>
+                        <p>Long-term studies indicate no significant increase in childhood cancer risk among children conceived through IVF compared to naturally conceived children.</p>
+                    </div>
+                    <div class="finding-card">
+                        <h3>Hormonal Considerations</h3>
+                        <p>The relationship between fertility medications and hormone-sensitive cancers requires continued monitoring and research.</p>
+                    </div>
+                    <div class="finding-card">
+                        <h3>Clinical Implications</h3>
+                        <p>Results support the continued use of IVF treatments with appropriate patient counseling and long-term follow-up protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="references" class="content-section">
+            <div class="container">
+                <h2>References & Further Reading</h2>
+                <div class="references-content">
+                    <p class="references-note">This research is based on comprehensive review of current literature in reproductive medicine and oncology. Key databases searched include:</p>
+                    <ul class="database-list">
+                        <li>PubMed/MEDLINE</li>
+                        <li>Cochrane Library</li>
+                        <li>Embase</li>
+                        <li>Web of Science</li>
+                    </ul>
+                    <p class="update-note">References and findings are regularly updated as new research becomes available.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2>Contact Information</h2>
+                <div class="contact-content">
+                    <p>For questions about this research or collaboration opportunities:</p>
+                    <div class="contact-info">
+                        <p><strong>Repository:</strong> <a href="https://github.com/h120750572/cancer-risk-and-IVF-EBM-review-">GitHub Repository</a></p>
+                        <p><strong>Research Focus:</strong> Evidence-Based Medicine in Reproductive Health</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 IVF Cancer Risk Research. This webpage presents ongoing research findings.</p>
+            <p>Last updated: <span id="last-updated"></span></p>
+        </div>
+    </footer>
+
+    <script>
+        // Set last updated date
+        document.getElementById('last-updated').textContent = new Date().toLocaleDateString();
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
